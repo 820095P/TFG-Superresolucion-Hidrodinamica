@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+Thumbs.db
+Desktop.ini
+
+/TRITON/TRITON_outputs/
+/TRITON/TRITON_outputs_visualized/
